@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "GardenScape AR",
+    "slug": "gardenscape-ar",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#16A34A"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.gardenscape.ar",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSCameraUsageDescription": "This app uses the camera for AR plant visualization in your garden.",
+        "NSLocationWhenInUseUsageDescription": "This app uses your location to provide environment-specific plant recommendations."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#16A34A"
+      },
+      "package": "com.gardenscape.ar",
+      "permissions": [
+        "CAMERA",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "scheme": "gardenscape",
+    "plugins": [
+      "expo-camera",
+      "expo-location",
+      "expo-router"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "dcef685b-ce49-475a-b0e0-5336f42c1bb5"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/dcef685b-ce49-475a-b0e0-5336f42c1bb5"
+    }
+  }
+}

@@ -1,0 +1,88 @@
+import { Product } from "../../store/useCartStore";
+
+export const mockProducts: Product[] = [
+  {
+    id: "1",
+    name: "Berry Blast",
+    price: 6.5,
+    description: "Smoothie - Mixed berries with yogurt",
+    customizable: true,
+  },
+  {
+    id: "2",
+    name: "Tropical Paradise",
+    price: 6.5,
+    description: "Smoothie - Mango, pineapple & coconut",
+    customizable: true,
+  },
+  {
+    id: "3",
+    name: "Green Power",
+    price: 7.0,
+    description: "Smoothie - Spinach, kale, apple & banana",
+    customizable: true,
+  },
+  {
+    id: "4",
+    name: "Chocolate Dream",
+    price: 7.5,
+    description: "Shake - Rich chocolate with ice cream",
+    customizable: true,
+  },
+  {
+    id: "5",
+    name: "Vanilla Classic",
+    price: 7.0,
+    description: "Shake - Creamy vanilla with ice cream",
+    customizable: true,
+  },
+  {
+    id: "6",
+    name: "Strawberry Heaven",
+    price: 7.0,
+    description: "Shake - Fresh strawberry with ice cream",
+    customizable: true,
+  },
+  {
+    id: "7",
+    name: "Protein Power",
+    price: 8.5,
+    description: "Shake - High protein with peanut butter",
+    customizable: true,
+  },
+  {
+    id: "8",
+    name: "Mango Tango",
+    price: 6.5,
+    description: "Smoothie - Fresh mango with Greek yogurt",
+    customizable: true,
+  },
+  {
+    id: "9",
+    name: "Peanut Butter Cup",
+    price: 8.0,
+    description: "Shake - Chocolate, peanut butter & banana",
+    customizable: true,
+  },
+  {
+    id: "10",
+    name: "Acai Energy",
+    price: 8.5,
+    description: "Smoothie - Acai berries with superfoods",
+    customizable: true,
+  },
+  {
+    id: "11",
+    name: "Cookies & Cream",
+    price: 7.5,
+    description: "Shake - Oreo cookies with vanilla ice cream",
+    customizable: true,
+  },
+  {
+    id: "12",
+    name: "Sunrise Citrus",
+    price: 6.0,
+    description: "Smoothie - Orange, lemon & ginger boost",
+    customizable: true,
+  },
+];
